@@ -1,111 +1,134 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SPINNR Pro – Documentation (v2.6)</title>
-  <style>
-    body { font-family: system-ui, -apple-system, sans-serif; background: #12161F; color: #E2E8F0; max-width: 900px; margin: 40px auto; padding: 0 20px; line-height: 1.55; }
-    h1 { color: #00FFCC; margin-bottom: 4px; }
-    .sub { color: #94A3B8; margin-top: 0; margin-bottom: 24px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
-    .card { background: #1A202C; border: 1px solid rgba(0,255,204,0.25); border-radius: 10px; padding: 16px 20px; }
-    h2 { margin: 0 0 10px 0; font-size: 1.02rem; color: #38BDF8; }
-    ul { list-style: none; padding: 0; margin: 0; }
-    li { margin: 7px 0; }
-    a { color: #00FFCC; text-decoration: none; font-weight: 600; }
-    a:hover { text-decoration: underline; }
-    .sub a { color: #38BDF8; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPINNR Pro – Official Manuals / Offizielle Handbücher (v2.7.0 – 12 Languages)</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 18px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+    background: #0B1120; color: #E2E8F0; line-height: 1.55;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; }
+  .hero {
+    background: linear-gradient(135deg, #111C33, #0F172A);
+    border: 1px solid rgba(0, 255, 204, 0.25);
+    border-radius: 14px; padding: 26px 28px; margin-bottom: 24px;
+  }
+  .kicker { color: #E8580C; font-weight: 800; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
+  h1 { margin: 6px 0 8px 0; font-size: 28px; color: #FFFFFF; }
+  .slogan { color: #00FFCC; font-weight: 700; font-size: 13px; letter-spacing: 0.05em; }
+  .sub { color: #94A3B8; font-size: 14px; margin: 8px 0 0 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-bottom: 24px; }
+  .card {
+    background: #111827; border: 1px solid rgba(255,255,255,0.10);
+    border-radius: 12px; padding: 16px 18px;
+  }
+  .card h2 {
+    margin: 0 0 10px 0; font-size: 16px; color: #FFFFFF;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .code {
+    font-size: 11px; font-weight: 800; color: #94A3B8;
+    background: rgba(255,255,255,0.07); padding: 2px 7px; border-radius: 999px;
+  }
+  .btn {
+    display: block; text-decoration: none; font-weight: 700; font-size: 13.5px;
+    padding: 9px 12px; border-radius: 8px; margin-bottom: 8px;
+    background: rgba(0, 255, 204, 0.12); color: #00FFCC;
+    border: 1px solid rgba(0, 255, 204, 0.35);
+  }
+  .btn:hover { background: rgba(0, 255, 204, 0.22); }
+  .btn.sec {
+    background: rgba(56, 189, 248, 0.10); color: #7DD3FC;
+    border-color: rgba(56, 189, 248, 0.30); margin-bottom: 0;
+  }
+  .btn.sec:hover { background: rgba(56, 189, 248, 0.20); }
+  .note {
+    background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 10px; padding: 14px 18px; font-size: 13px; color: #94A3B8;
+  }
+  a { color: #38BDF8; }
+</style>
 </head>
 <body>
-  <h1>SPINNR Pro – Documentation</h1>
-  <p class="sub">Version v2.6.0 • 12 Languages • Offline-ready PDF Manuals • <a href="https://www.spinnr-pro.de">www.spinnr-pro.de</a></p>
+<div class="wrap">
+  <div class="hero">
+    <div class="kicker">Official Documentation &bull; Version 2.7.0 &bull; 12 Languages</div>
+    <h1>SPINNR Pro – Handbücher / Manuals</h1>
+    <div class="slogan">NO CLOUD. NO ABO. NO LIMITS. JUST SPINNR.</div>
+    <p class="sub">Standalone Indoor Cycling for Linux, Windows &amp; macOS – Real-Life Videos, 3D GPX World (Seasons, 3D Riding Audio, Oncoming Traffic &amp; Corner Braking), 250 m Velodrome &amp; ERG Workouts.</p>
+  </div>
+
   <div class="grid">
-  <div class="card">
-    <h2>Deutsch (DE)</h2>
-    <ul>
-      <li>📖 <a href="v2.6/user-guide-de.pdf">Benutzerhandbuch (PDF)</a></li>
-      <li>🛠 <a href="v2.6/install-guide-de.pdf">Installationsanleitung (PDF)</a></li>
-    </ul>
+    <div class="card">
+      <h2>Deutsch <span class="code">DE</span></h2>
+      <a class="btn" href="v2.7/user-guide-de.pdf">Benutzerhandbuch (PDF)</a>
+      <a class="btn sec" href="v2.7/install-guide-de.pdf">Installationsanleitung (PDF)</a>
+    </div>
+    <div class="card">
+      <h2>English <span class="code">EN</span></h2>
+      <a class="btn" href="v2.7/user-guide-en.pdf">User Manual (PDF)</a>
+      <a class="btn sec" href="v2.7/install-guide-en.pdf">Installation Guide (PDF)</a>
+    </div>
+    <div class="card">
+      <h2>Français <span class="code">FR</span></h2>
+      <a class="btn" href="v2.7/user-guide-fr.pdf">Manuel d'utilisation (PDF)</a>
+      <a class="btn sec" href="v2.7/install-guide-fr.pdf">Guide d'installation (PDF)</a>
+    </div>
+    <div class="card">
+      <h2>Italiano <span class="code">IT</span></h2>
+      <a class="btn" href="v2.7/user-guide-it.pdf">Manuale d'uso (PDF)</a>
+      <a class="btn sec" href="v2.7/install-guide-it.pdf">Guida all'installazione (PDF)</a>
+    </div>
+    <div class="card">
+      <h2>Español <span class="code">ES</span></h2>
+      <a class="btn" href="v2.7/user-guide-es.pdf">Manual de usuario (PDF)</a>
+      <a class="btn sec" href="v2.7/install-guide-es.pdf">Guía de instalación (PDF)</a>
+    </div>
+    <div class="card">
+      <h2>Nederlands <span class="code">NL</span></h2>
+      <a class="btn" href="v2.7/user-guide-nl.pdf">Gebruikershandleiding (PDF)</a>
+      <a class="btn sec" href="v2.7/install-guide-nl.pdf">Installatiehandleiding (PDF)</a>
+    </div>
+    <div class="card">
+      <h2>Polski <span class="code">PL</span></h2>
+      <a class="btn" href="v2.7/user-guide-pl.pdf">Podręcznik użytkownika (PDF)</a>
+      <a class="btn sec" href="v2.7/install-guide-pl.pdf">Instrukcja instalacji (PDF)</a>
+    </div>
+    <div class="card">
+      <h2>Português <span class="code">PT</span></h2>
+      <a class="btn" href="v2.7/user-guide-pt.pdf">Manual do utilizador (PDF)</a>
+      <a class="btn sec" href="v2.7/install-guide-pt.pdf">Guia de instalação (PDF)</a>
+    </div>
+    <div class="card">
+      <h2>Dansk <span class="code">DA</span></h2>
+      <a class="btn" href="v2.7/user-guide-da.pdf">Brugervejledning (PDF)</a>
+      <a class="btn sec" href="v2.7/install-guide-da.pdf">Installationsvejledning (PDF)</a>
+    </div>
+    <div class="card">
+      <h2>Svenska <span class="code">SV</span></h2>
+      <a class="btn" href="v2.7/user-guide-sv.pdf">Användarhandbok (PDF)</a>
+      <a class="btn sec" href="v2.7/install-guide-sv.pdf">Installationsguide (PDF)</a>
+    </div>
+    <div class="card">
+      <h2>Norsk (Bokmål) <span class="code">NB</span></h2>
+      <a class="btn" href="v2.7/user-guide-nb.pdf">Brukerhåndbok (PDF)</a>
+      <a class="btn sec" href="v2.7/install-guide-nb.pdf">Installasjonsveiledning (PDF)</a>
+    </div>
+    <div class="card">
+      <h2>Čeština <span class="code">CS</span></h2>
+      <a class="btn" href="v2.7/user-guide-cs.pdf">Uživatelská příručka (PDF)</a>
+      <a class="btn sec" href="v2.7/install-guide-cs.pdf">Instalační příručka (PDF)</a>
+    </div>
   </div>
-  <div class="card">
-    <h2>English (EN)</h2>
-    <ul>
-      <li>📖 <a href="v2.6/user-guide-en.pdf">User Guide (PDF)</a></li>
-      <li>🛠 <a href="v2.6/install-guide-en.pdf">Installation Guide (PDF)</a></li>
-    </ul>
+
+  <div class="note">
+    <strong>Automatic Download in SPINNR Pro v2.7.0:</strong> Opening the <em>Manual / Handbuch</em> menu automatically fetches the PDF matching your active interface language from <code>v2.7/</code> (with fallback <em>Language &rarr; EN &rarr; DE</em>) into your local offline cache.<br><br>
+    Archive: <a href="v2.6/user-guide-de.pdf">v2.6 DE User Manual</a> &middot; <a href="v2.6/install-guide-de.pdf">v2.6 DE Install Guide</a> &middot; Website: <a href="https://www.spinnr-pro.de">www.spinnr-pro.de</a>
   </div>
-  <div class="card">
-    <h2>Français (FR)</h2>
-    <ul>
-      <li>📖 <a href="v2.6/user-guide-fr.pdf">Manuel d'utilisation (PDF)</a></li>
-      <li>🛠 <a href="v2.6/install-guide-fr.pdf">Guide d'installation (PDF)</a></li>
-    </ul>
-  </div>
-  <div class="card">
-    <h2>Italiano (IT)</h2>
-    <ul>
-      <li>📖 <a href="v2.6/user-guide-it.pdf">Manuale utente (PDF)</a></li>
-      <li>🛠 <a href="v2.6/install-guide-it.pdf">Guida all'installazione (PDF)</a></li>
-    </ul>
-  </div>
-  <div class="card">
-    <h2>Español (ES)</h2>
-    <ul>
-      <li>📖 <a href="v2.6/user-guide-es.pdf">Manual de usuario (PDF)</a></li>
-      <li>🛠 <a href="v2.6/install-guide-es.pdf">Guía de instalación (PDF)</a></li>
-    </ul>
-  </div>
-  <div class="card">
-    <h2>Nederlands (NL)</h2>
-    <ul>
-      <li>📖 <a href="v2.6/user-guide-nl.pdf">Gebruikershandleiding (PDF)</a></li>
-      <li>🛠 <a href="v2.6/install-guide-nl.pdf">Installatiehandleiding (PDF)</a></li>
-    </ul>
-  </div>
-  <div class="card">
-    <h2>Polski (PL)</h2>
-    <ul>
-      <li>📖 <a href="v2.6/user-guide-pl.pdf">Podręcznik użytkownika (PDF)</a></li>
-      <li>🛠 <a href="v2.6/install-guide-pl.pdf">Instrukcja instalacji (PDF)</a></li>
-    </ul>
-  </div>
-  <div class="card">
-    <h2>Português (PT)</h2>
-    <ul>
-      <li>📖 <a href="v2.6/user-guide-pt.pdf">Manual do utilizador (PDF)</a></li>
-      <li>🛠 <a href="v2.6/install-guide-pt.pdf">Guia de instalação (PDF)</a></li>
-    </ul>
-  </div>
-  <div class="card">
-    <h2>Dansk (DA)</h2>
-    <ul>
-      <li>📖 <a href="v2.6/user-guide-da.pdf">Brugermanual (PDF)</a></li>
-      <li>🛠 <a href="v2.6/install-guide-da.pdf">Installationsvejledning (PDF)</a></li>
-    </ul>
-  </div>
-  <div class="card">
-    <h2>Svenska (SV)</h2>
-    <ul>
-      <li>📖 <a href="v2.6/user-guide-sv.pdf">Användarmanual (PDF)</a></li>
-      <li>🛠 <a href="v2.6/install-guide-sv.pdf">Installationsguide (PDF)</a></li>
-    </ul>
-  </div>
-  <div class="card">
-    <h2>Norsk Bokmål (NB)</h2>
-    <ul>
-      <li>📖 <a href="v2.6/user-guide-nb.pdf">Brukermanual (PDF)</a></li>
-      <li>🛠 <a href="v2.6/install-guide-nb.pdf">Installasjonsveiledning (PDF)</a></li>
-    </ul>
-  </div>
-  <div class="card">
-    <h2>Čeština (CS)</h2>
-    <ul>
-      <li>📖 <a href="v2.6/user-guide-cs.pdf">Uživatelská příručka (PDF)</a></li>
-      <li>🛠 <a href="v2.6/install-guide-cs.pdf">Instalační příručka (PDF)</a></li>
-    </ul>
-  </div>
-  </div>
+</div>
 </body>
 </html>
